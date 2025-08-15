@@ -1,0 +1,109 @@
+APTUS CLEAN PROGRAM
+High-performance nutrition for high-value crops
+
+Substrate types:
+Coco coir, coco blends, perlite, vermiculite, hydroton, rockwool, stonewool, water, peat, soil
+
+System:
+Drain-to-waste, recirculating, DWC, ebb-and-flow, NFT, aeroponics
+
+Growth phase: Week of growth
+
+Vegetative Week 1:
+  Fill tank with fresh water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 2 ml/Gal
+  BASE: 5 ml/Gal
+  BREAKOUT POWDER: mix well
+  FINALEBOOST: mix well
+  Check pH: pH 5.8
+
+Vegetative Week 2-3+:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 5.5 ml/Gal
+  BREAKOUT POWDER: mix well
+  FINALEBOOST: mix well
+  Check pH: pH 5.8
+
+Flower Week 1:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 6.5 ml/Gal
+  BREAKOUT POWDER: 1 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 5.9
+
+Flower Week 2:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 8 ml/Gal
+  BREAKOUT POWDER: 1 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 6.0
+
+Flower Week 3:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 8 ml/Gal
+  BREAKOUT POWDER: 2 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 6.1
+
+Flower Week 4:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 8 ml/Gal
+  BREAKOUT POWDER: 2 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 6.1
+
+Flower Week 5:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 8 ml/Gal
+  BREAKOUT POWDER: 2 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 6.2
+
+Flower Week 6:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 6.5 ml/Gal
+  BREAKOUT POWDER: 2 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 6.2
+
+Flower Week 7:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 5 ml/Gal
+  BREAKOUT POWDER: 2 g/Gal
+  FINALEBOOST: mix well
+  Check pH: pH 6.2
+
+Final Flower Week 8:
+  Refresh Water
+  SYSTEM-CLEAN: 2 ml/Gal
+  MINERAL-CALMAG: 3 ml/Gal
+  BASE: 5 ml/Gal
+  BREAKOUT POWDER: mix well
+  FINALEBOOST: mix well
+  Check pH: pH 6.2
+
+OPTIONAL foliar program:
+
+FASILITOR: 2 ml/Gal (all weeks)
+STARTBOOST: 4 ml/Gal (all weeks)
+BLOOMBOOST: 4 ml/Gal (all weeks)
+
+Note: If adding FASILITOR to this program be sure to mix into the water first before adding SYSTEM-CLEAN.
+

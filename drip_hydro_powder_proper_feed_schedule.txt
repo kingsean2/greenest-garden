@@ -1,0 +1,102 @@
+Drip Hydro Powder Proper Feed Schedule (grams/gallon)
+
+Recommended for Soil, Coco, & Rockwool
+
+Clone:
+  Powder A: 4
+  Powder B: 4
+  Powder C: 1
+  Powder D: 0.2
+  Flow (optional): 2
+
+Vegetative (Week 1):
+  Powder A: 4
+  Powder B: 4
+  Powder C: 1
+  Powder D: 0.2
+  Flow (optional): 2
+
+Vegetative (Week 2):
+  Powder A: 4
+  Powder B: 4
+  Powder C: 1
+  Powder D: 0.2
+  Flow (optional): 2
+
+Vegetative (Week 3):
+  Powder A: 4
+  Powder B: 4
+  Powder C: 1
+  Powder D: 0.2
+  Flow (optional): 2
+
+Vegetative (Week 4):
+  Powder A: 4
+  Powder B: 4
+  Powder C: 1
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 1):
+  Powder A: 3
+  Powder B: 3
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 2):
+  Powder A: 3
+  Powder B: 3
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 3):
+  Powder A: 3
+  Powder B: 3
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 4):
+  Powder A: 3
+  Powder B: 3
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 5):
+  Powder A: 3
+  Powder B: 3
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 6):
+  Powder A: 2
+  Powder B: 2
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 7):
+  Powder A: 2
+  Powder B: 2
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flower (Week 8):
+  Powder A: 2
+  Powder B: 2
+  Powder C: 2
+  Powder D: 0.2
+  Flow (optional): 2
+
+Flush:
+  Powder A: 0
+  Powder B: 0
+  Powder C: 0
+  Powder D: 0.1
+  Flow (optional): 0
+

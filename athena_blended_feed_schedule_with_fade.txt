@@ -1,0 +1,164 @@
+Athena Blended Feed Schedule with Fade (Imperial)
+
+All measurements are mL per gallon
+
+Growth Stage: CLONE
+  Feed W1:
+    Grow B: 11
+    Grow A: 11
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.0
+    PPM (500 scale): 1000
+    PPM (700 scale): 1400
+    pH (Coco/Rockwool): 5.8-6.2
+    pH (Peat based mediums): 6.0-6.4
+
+Growth Stage: VEG
+  Feed W1:
+    Grow B: 11
+    Grow A: 11
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.1
+    PPM (500 scale): 1050
+    PPM (700 scale): 1470
+    pH (Coco/Rockwool): 5.8-6.2
+    pH (Peat based mediums): 6.0-6.4
+  Feed W2:
+    Grow B: 11
+    Grow A: 11
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.1
+    PPM (500 scale): 1050
+    PPM (700 scale): 1470
+    pH (Coco/Rockwool): 5.8-6.2
+    pH (Peat based mediums): 6.0-6.4
+  Feed W3:
+    Grow B: 11
+    Grow A: 11
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.1
+    PPM (500 scale): 1050
+    PPM (700 scale): 1470
+    pH (Coco/Rockwool): 5.8-6.2
+    pH (Peat based mediums): 6.0-6.4
+  Feed W4:
+    Grow B: 11
+    Grow A: 11
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.1
+    PPM (500 scale): 1050
+    PPM (700 scale): 1470
+    pH (Coco/Rockwool): 5.8-6.2
+    pH (Peat based mediums): 6.0-6.4
+
+Growth Stage: FLOWER
+  Feed W1:
+    Bloom B: 5
+    Bloom A: 5
+    PK: 4
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.3
+    PPM (500 scale): 1150
+    PPM (700 scale): 1610
+    pH (All): 6.0-6.4
+  Feed W2:
+    Bloom B: 10
+    Bloom A: 10
+    PK: 6
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.3
+    PPM (500 scale): 1150
+    PPM (700 scale): 1610
+    pH (All): 6.0-6.4
+  Feed W3:
+    Bloom B: 12
+    Bloom A: 12
+    PK: 9
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.5
+    PPM (500 scale): 1250
+    PPM (700 scale): 1750
+    pH (All): 6.0-6.4
+  Feed W4:
+    Bloom B: 12
+    Bloom A: 12
+    PK: 10
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.6
+    PPM (500 scale): 1300
+    PPM (700 scale): 1820
+    pH (All): 6.0-6.4
+  Feed W5:
+    Bloom B: 12
+    Bloom A: 12
+    PK: 12
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.4
+    PPM (500 scale): 1200
+    PPM (700 scale): 1680
+    pH (All): 6.0-6.4
+  Feed W6:
+    Bloom B: 12
+    Bloom A: 12
+    PK: 12
+    CaMg: 3-5
+    Cleanse: 2-5
+    EC: 2.3
+    PPM (500 scale): 1150
+    PPM (700 scale): 1610
+    pH (All): 6.0-6.4
+  Feed W7:
+    Fade: 12
+    Cleanse: 2-5
+    EC: 1.7
+    PPM (500 scale): 850
+    PPM (700 scale): 1190
+    pH (All): 6.0-6.4
+  Feed W8:
+    Fade: 12
+    Cleanse: 2-5
+    EC: 1.7
+    PPM (500 scale): 850
+    PPM (700 scale): 1190
+    pH (All): 6.0-6.4
+  Feed W9:
+    Fade: 12
+    Cleanse: 2-5
+    EC: 1.7
+    PPM (500 scale): 850
+    PPM (700 scale): 1190
+    pH (All): 6.0-6.4
+
+Pre-Soak:
+  Cleanse: 1
+  EC: 1.0
+  PPM (500 scale): 500
+  PPM (700 scale): 700
+  pH (Coco/Rockwool): 5.6
+
+Flush:
+  RO + Cleanse: 10 mL
+  EC: <0.1
+  PPM (500 scale): <50
+  PPM (700 scale): <70
+  pH (Coco/Rockwool): 5.5-5.8
+  pH (Rockwool): 5.0-5.5
+
+Spray Program (mL per gallon):
+  Preventative IPM:
+    Week 1-7: 90
+  Pressure IPM:
+    Week 1-7: 120
+  Maximize Stack:
+    Week 1-7: 7
+

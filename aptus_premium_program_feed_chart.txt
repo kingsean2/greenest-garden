@@ -1,0 +1,156 @@
+APTUS PREMIUM PROGRAM
+High-performance nutrition for high-value crops
+
+Substrate types:
+Coco coir, coco blends, perlite, peat, soil
+
+System:
+Drain-to-waste, recirculating
+
+Growth phase: Week of growth
+
+Vegetative Week 1:
+  Fill tank with fresh water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1 ml/Gal
+  PEAKBOOST: 1 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: mix well
+  BLOOMBOOST: mix well
+  BASE: 5 ml/Gal
+  BASE to EC level (ppm 700): 12-14
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 5.8
+
+Vegetative Week 2-3+:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: mix well
+  BLOOMBOOST: mix well
+  BASE: 6 ml/Gal
+  BASE to EC level (ppm 700): 12-14
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 5.8
+
+Flower Week 1:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 0.75 ml/Gal
+  BLOOMBOOST: 1 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 12-14
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 5.9
+
+Flower Week 2:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 0.75 ml/Gal
+  BLOOMBOOST: 1.25 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 14-16
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.0
+
+Flower Week 3:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 1 ml/Gal
+  BLOOMBOOST: 1.25 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 14-16
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.1
+
+Flower Week 4:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 1.25 ml/Gal
+  BLOOMBOOST: 1.5 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 14-16
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.1
+
+Flower Week 5:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 1.25 ml/Gal
+  BLOOMBOOST: 1.5 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 14-16
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.2
+
+Flower Week 6:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1.25 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 1.5 ml/Gal
+  BLOOMBOOST: 1.75 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 14-16
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.2
+
+Flower Week 7:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 2 ml/Gal
+  BLOOMBOOST: 2 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 14-16
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.2
+
+Flower Week 8:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 2.5 ml/Gal
+  BLOOMBOOST: 2.5 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 10-12
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.2
+
+Final Flower Week:
+  Refresh Water
+  FASILITOR: 0.5 ml/Gal
+  MASSBOOST: 1 ml/Gal
+  PEAKBOOST: 0.5 ml/Gal
+  STARTBOOST: 1 ml/Gal
+  FINALEBOOST: 2.5 ml/Gal
+  BLOOMBOOST: 2.5 ml/Gal
+  BASE: 6-8 ml/Gal
+  BASE to EC level (ppm 700): 700-840
+  ECOZEN: 1 ml/Gal
+  Check pH: pH 6.2
+
+Note: Preferably use nutrient mix immediately, but always within 3 days. For longer / 7 days reservoirs, follow the CLEAN program.
+

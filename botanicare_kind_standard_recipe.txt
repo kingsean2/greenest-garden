@@ -1,0 +1,60 @@
+Botanicare KIND Standard Recipe
+
+Amounts in ml/gallon
+
+Seedlings / Clones (Week 1):
+  KIND Base: 4 ml
+  KIND Grow: 4 ml
+  KIND Bloom: 4 ml
+
+Vegetative (Week 1):
+  KIND Base: 6 ml
+  KIND Grow: 8 ml
+
+Vegetative (Week 2):
+  KIND Base: 8 ml
+  KIND Grow: 10 ml
+
+Vegetative (Week 3):
+  KIND Base: 8 ml
+  KIND Grow: 12 ml
+
+Bloom Transition (Week 1):
+  KIND Base: 12 ml
+  KIND Bloom: 10 ml
+
+Flowering / Fruiting (Week 2):
+  KIND Base: 12 ml
+  KIND Bloom: 10 ml
+
+Flowering / Fruiting (Week 3):
+  KIND Base: 10 ml
+  KIND Bloom: 15 ml
+
+Flowering / Fruiting (Week 4):
+  KIND Base: 10 ml
+  KIND Bloom: 15 ml
+
+Flowering / Fruiting (Week 5):
+  KIND Base: 10 ml
+  KIND Bloom: 15 ml
+
+Flowering / Fruiting (Week 6):
+  KIND Base: 8 ml
+  KIND Bloom: 16 ml
+
+Ripening (Week 7):
+  KIND Base: 8 ml
+  KIND Bloom: 16 ml
+
+Ripening (Week 8):
+  KIND Base: 6 ml
+  KIND Bloom: 12 ml
+
+Conversions:
+  1/2 tsp = 2.5 ml
+  1 teaspoon = 5 ml
+  1 tablespoon = 15 ml
+  1 ounce = 30 ml
+  1 gallon = 3.8 liters
+

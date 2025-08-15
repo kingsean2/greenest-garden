@@ -1,0 +1,47 @@
+Botanicare CNS17 Standard Recipe
+
+Amounts in ml/gallon
+
+Seedlings / Clones (Week 1):
+  CNS17 Grow: 7 ml
+
+Vegetative (Week 1):
+  CNS17 Grow: 17 ml
+
+Vegetative (Week 2):
+  CNS17 Grow: 19 ml
+
+Vegetative (Week 3):
+  CNS17 Grow: 20 ml
+
+Bloom Transition (Week 1):
+  CNS17 Bloom: 20 ml
+
+Flowering / Fruiting (Week 2):
+  CNS17 Bloom: 20 ml
+
+Flowering / Fruiting (Week 3):
+  CNS17 Bloom: 22 ml
+
+Flowering / Fruiting (Week 4):
+  CNS17 Bloom: 24 ml
+
+Flowering / Fruiting (Week 5):
+  CNS17 Bloom: 25 ml
+
+Flowering / Fruiting (Week 6):
+  CNS17 Bloom: 25 ml
+
+Ripening (Week 7):
+  CNS17 Ripe: 27 ml
+
+Ripening (Week 8):
+  CNS17 Ripe: 22 ml
+
+Conversions:
+  1/2 tsp = 2.5 ml
+  1 teaspoon = 5 ml
+  1 tablespoon = 15 ml
+  1 ounce = 30 ml
+  1 gallon = 3.8 liters
+
